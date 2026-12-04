@@ -18,6 +18,8 @@
 
 </div>
 
+[![GitHub Commits Badge](https://ghcommits.com/api/badge/Mohammad-Abo-Al-Ghozlan.svg)](https://ghcommits.com/u/Mohammad-Abo-Al-Ghozlan)
+
 ---
 
 ## About
