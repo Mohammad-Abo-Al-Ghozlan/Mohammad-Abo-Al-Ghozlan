@@ -18,7 +18,6 @@
 
 </div>
 
-[![GitHub Commits Badge](https://ghcommits.com/api/badge/Mohammad-Abo-Al-Ghozlan.svg)](https://ghcommits.com/u/Mohammad-Abo-Al-Ghozlan)
 <p align="center">
   <a href="https://ghcommits.com/u/Mohammad-Abo-Al-Ghozlan">
     <img src="https://ghcommits.com/api/badge/Mohammad-Abo-Al-Ghozlan.svg" alt="GitHub Commits Badge" />
